@@ -1,0 +1,16 @@
+backend/node_modules/
+backend/dist/
+frontend/node_modules/
+
+# IDEs and editors
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
